@@ -1,0 +1,11 @@
+body{background:#f4f6f9;font-family:Arial}
+.auth-bg{min-height:100vh;background:linear-gradient(120deg,#3a6cf4,#264db3)}
+.auth-card{width:380px;border-radius:12px}
+.kpi{border-radius:12px;color:#fff}
+.kpi.total{background:#3a6cf4}
+.kpi.active{background:#2ecc71}
+.kpi.inactive{background:#e74c3c}
+.kpi.dept{background:#f39c12}
+.badge{padding:6px 10px;font-size:12px}
+.avatar{width:32px;height:32px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:#3a6cf4;color:#fff;font-weight:600}
+.progress{height:8px}
